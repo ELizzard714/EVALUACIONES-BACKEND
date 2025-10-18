@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block detail %}
+<div class= "detail">
+    <h1>{{ detail.name }}</h1>
+        <a href="{% url 'index' %}">volver</a>
+        <br>
+        <h3>{{ detail.name }}</h3>
+        <p>Precio: ${{ detail.price }}</p>
+        <p>Categoría: {{ detail.category }}</p>
+        <p>Unidades restantes: {{ detail.stock }}</p>
+        <p>{{ detail.description }}</p>
+        <img src="{{ detail.image }}">
+        
+</div>
+{% endblock detail %}

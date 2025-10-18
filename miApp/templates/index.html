@@ -1,0 +1,18 @@
+
+{% extends "base.html" %}
+{% block index %}
+<div class= "index">    
+    <h1 style="text-align: center;">El capricho del artísta</h1>
+    <p style="text-align: center;">Somos un emprendimiento dedicado a implementos para artístas, aquí encontrarás todo lo que necesitas!</p>
+    <br>
+    <h2 style="text-align: center;">Nuestros productos</h2>
+    <br>
+    <main>
+        {% for Product in allProduct %}
+            <p>{{ Product.name }}</p>
+            <p>Precio: {{ Product.price }}</p>
+            <a href="{% url 'detail' Product.id %}">Ver detalles</a>
+            <hr>
+        {% endfor %}
+    </div>
+{% endblock index %}
